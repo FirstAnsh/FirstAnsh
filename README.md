@@ -7,7 +7,7 @@
 
 ### 🚀 What I'm Currently Working On
 - 🧠 **Genesis:** Developing and architecting a specialized AI agent utilizing modern LLM tools.
-- 💻 **Algorithmic Problem Solving:** Expanding my `python-journey` repository with pattern-based Data Structures and Algorithms solutions and consistently grinding LeetCode.
+- 💻 **Algorithmic Problem Solving:** Expanding my `python-journey` repository with pattern-based Data Structures and Algorithms solutions
 - 🔬 **ML Workflow Engineering:** Building out machine learning experimentation pipelines using Kaggle, Hugging Face, and Weights & Biases.
 
 ### 🛠️ Tech Stack & Tools
