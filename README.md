@@ -1,36 +1,49 @@
-<h1 align="center">Hi 👋, I'm Ansh Yewale</h1>
-<h3 align="center">Building AI Agents | 2nd Year B.Tech AIML </h3>
-
-<p align="left"> 
-  I'm an Artificial Intelligence and Machine Learning undergraduate focused on full-lifecycle ML engineering and algorithmic problem-solving. I bridge the gap between theoretical data structures and applied machine learning by building intelligent tools and experimenting with modern AI workflows.
+<h1 align="center">Hi, I'm Ansh Yewale</h1> <p align="center">
+BTech CSE (AI-ML) student | Python | Machine Learning | Building practical software projects
+</p> <p align="center">
+  <a href="https://www.linkedin.com/in/ansh-yewale-3293653a3/">LinkedIn</a> ·
+  <a href="https://leetcode.com/u/FirstAnsh/">LeetCode</a> ·
+  <a href="https://www.kaggle.com/anshyewale">Kaggle</a>
 </p>
 
-### 🚀 What I'm Currently Working On
-- 🧠 **Genesis:** Developing and architecting a specialized AI agent utilizing modern LLM tools.
-- 💻 **Algorithmic Problem Solving:** Expanding my `python-journey` repository with pattern-based Data Structures and Algorithms solutions
-- 🔬 **ML Workflow Engineering:** Building out machine learning experimentation pipelines using Kaggle, Hugging Face, and Weights & Biases.
+## About me
 
-### 🛠️ Tech Stack & Tools
-- **Languages:** Python
-- **AI/ML Ecosystem:** Hugging Face, Weights & Biases, Kaggle
-- **Developer & System Tools:** Git, GitHub, Android System Debugging (LADB/Shizuku)
+I am a third-semester BTech Computer Science and Engineering student specialising in Artificial Intelligence and Machine Learning at Vidharbha Institute of Technology, Nagpur.
 
-### 📈 GitHub Stats
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=FirstAnsh&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" height="192"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FirstAnsh&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="192"/>
-</p>
+I am currently building a stronger foundation in Python, machine learning workflows, backend development, Git, and data structures. My goal is to turn small experiments into reproducible projects that are easy to run, evaluate, and explain.
 
-### 📫 Let's Connect
+## What I am working on
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/ansh-yewale-3293653a3/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://leetcode.com/u/FirstAnsh/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" />
-  </a>
-  <a href="https://www.kaggle.com/anshyewale" target="_blank">
-    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=Kaggle&logoColor=white" alt="Kaggle" />
-  </a>
-</p>
+- **Genesis:** A Python-based ML workflow project for dataset ingestion, Random Forest training, evaluation plots, local model persistence, experiment tracking, and a Streamlit interface.
+
+- **Python journey:** Structured practice in Python and core data structures and algorithms.
+
+- **Portfolio improvement:** Adding tests, reproducible setup instructions, measurable results, and deployment evidence to my projects.
+
+## Current technical focus
+
+- **Language:** Python
+
+- **Machine learning:** pandas, NumPy, scikit-learn, model evaluation
+
+- **Interfaces and tools:** Streamlit, Git, GitHub, environment variables
+
+- **Learning next:** REST APIs, SQL, Docker, testing, CI, and backend fundamentals
+
+## Featured repositories
+
+- [Genesis](https://github.com/FirstAnsh/genesis) — ML workflow and Streamlit interface project
+
+- [Python Journey](https://github.com/FirstAnsh/python-journey) — Python and DSA practice
+
+## Learning honestly and consistently
+
+I am building my DSA practice gradually and documenting progress through code and explanations. I do not claim advanced competitive-programming experience; my current focus is developing breadth across the core problem-solving patterns.
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/ansh-yewale-3293653a3/)
+
+- [LeetCode](https://leetcode.com/u/FirstAnsh/)
+
+- [Kaggle](https://www.kaggle.com/anshyewale)
