@@ -1,24 +1,24 @@
 <h1 align="center">Hi, I'm Ansh Yewale</h1> <p align="center">
-BTech CSE (AI-ML) student | Python | Machine Learning | Building practical software projects
+BTech CSE (AI-ML) student building practical Python, machine-learning, and backend projects.
 </p> <p align="center">
-  <a href="https://www.linkedin.com/in/ansh-yewale-3293653a3/">LinkedIn</a> ·
+  <a href="https://www.linkedin.com/in/ansh-yewale-3293653a/">LinkedIn</a> ·
   <a href="https://leetcode.com/u/FirstAnsh/">LeetCode</a> ·
   <a href="https://www.kaggle.com/anshyewale">Kaggle</a>
 </p>
 
 ## About me
 
-I am a third-semester BTech Computer Science and Engineering student specialising in Artificial Intelligence and Machine Learning at Vidharbha Institute of Technology, Nagpur.
+I am a BTech Computer Science and Engineering student specialising in Artificial Intelligence and Machine Learning at Vidharbha Institute of Technology, Nagpur.
 
-I am currently building a stronger foundation in Python, machine learning workflows, backend development, Git, and data structures. My goal is to turn small experiments into reproducible projects that are easy to run, evaluate, and explain.
+I am building a strong foundation in Python, machine-learning workflows, backend development, Git, and data structures. My goal is to turn experiments into reproducible projects that are easy to run, evaluate, and explain.
 
-## What I am working on
+## What I'm working on
 
-- **Genesis:** A Python-based ML workflow project for dataset ingestion, Random Forest training, evaluation plots, local model persistence, experiment tracking, and a Streamlit interface.
+- **Genesis:** A student-built Python and Streamlit project for dataset ingestion, Random Forest training, model evaluation, and local artifact generation.
 
-- **Python journey:** Structured practice in Python and core data structures and algorithms.
+- **Python Journey:** Structured practice in Python, problem solving, and core data structures and algorithms.
 
-- **Portfolio improvement:** Adding tests, reproducible setup instructions, measurable results, and deployment evidence to my projects.
+- **Next step:** Extending my portfolio with tested backend APIs and reproducible development workflows.
 
 ## Current technical focus
 
@@ -26,9 +26,9 @@ I am currently building a stronger foundation in Python, machine learning workfl
 
 - **Machine learning:** pandas, NumPy, scikit-learn, model evaluation
 
-- **Interfaces and tools:** Streamlit, Git, GitHub, environment variables
+- **Tools:** Streamlit, Git, GitHub, virtual environments, environment variables
 
-- **Learning next:** REST APIs, SQL, Docker, testing, CI, and backend fundamentals
+- **Learning next:** REST APIs, SQL, testing, Docker, CI, and backend fundamentals
 
 ## Featured repositories
 
@@ -36,13 +36,13 @@ I am currently building a stronger foundation in Python, machine learning workfl
 
 - [Python Journey](https://github.com/FirstAnsh/python-journey) — Python and DSA practice
 
-## Learning honestly and consistently
+## Learning in public
 
-I am building my DSA practice gradually and documenting progress through code and explanations. I do not claim advanced competitive-programming experience; my current focus is developing breadth across the core problem-solving patterns.
+I am building my DSA practice gradually and documenting progress through code and explanations. I focus on work I can understand, run, and improve rather than claiming expertise before I have the evidence.
 
 ## Connect
 
-- [LinkedIn](https://www.linkedin.com/in/ansh-yewale-3293653a3/)
+- [LinkedIn](https://www.linkedin.com/in/ansh-yewale-3293653a/)
 
 - [LeetCode](https://leetcode.com/u/FirstAnsh/)
 
