@@ -42,7 +42,7 @@ I am building my DSA practice gradually and documenting progress through code an
 
 ## Connect
 
-- [LinkedIn](https://www.linkedin.com/in/ansh-yewale-3293653a/)
+- [LinkedIn](https://www.linkedin.com/in/ansh-yewale-3293653a3/)
 
 - [LeetCode](https://leetcode.com/u/FirstAnsh/)
 
