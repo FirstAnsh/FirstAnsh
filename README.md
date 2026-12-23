@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Ansh Yewale</h1> <p align="center">
 BTech CSE (AI-ML) student building practical Python, machine-learning, and backend projects.
 </p> <p align="center">
-  <a href="https://www.linkedin.com/in/ansh-yewale-3293653a/">LinkedIn</a> ·
+  <a href="https://www.linkedin.com/in/ansh-yewale-3293653a3/">LinkedIn</a> ·
   <a href="https://leetcode.com/u/FirstAnsh/">LeetCode</a> ·
   <a href="https://www.kaggle.com/anshyewale">Kaggle</a>
 </p>
